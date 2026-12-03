@@ -1,15 +1,15 @@
 {
-  "version": "0.1.6",
-  "notes": "Nightforge 0.1.6",
-  "pub_date": "2026-12-02T06:52:49Z",
+  "version": "0.1.7",
+  "notes": "Nightforge 0.1.7",
+  "pub_date": "2026-12-03T06:10:31Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWS9TcTBIcTNiSDhjMnYyczQ4UUlXNFpINUNUVEx3NzNxV0ZxL0ZPejF3MFh1cVJ2WXRJUXd0b21pVC9yaTJ1Z0N2bjBnMVNrOFZoR2doNkdPdUNKbm45S2xWa1EwclFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk0MzQ0CWZpbGU6TmlnaHRmb3JnZV8wLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYKc2UySzFFOHRkY2VnYzM1Ky9nV3BLZjdYNmRqUnFkK0pUN2VLWlFsK3gzdStrVktNNGlyZkI0ejkwV3NpRTFlU3BZUkVMYS9hbXArWk9rcExXSDJmQXc9PQo=",
-      "url": "https://github.com/Nightfell-dev/nightforge-addons/releases/download/Nightforge-v0.1.6/Nightforge_0.1.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWS9TcTBIcTNiSDBBMzBpZVE2MFh4Qk0rTnpoTWEvdkJmMVR5aitZRHE4NFljbytCamdNWWhLdXh6aHl5RWhKSFZvcWxvamprNkV2NmhVWkhJRElqeHhHTmJkUGMyeUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc4MTk0CWZpbGU6TmlnaHRmb3JnZV8wLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjcKdjBJQjh6aXZRN1RKdHVJK053RUNNUlU5dTdCV1RTdll6TlJJL00zUkZwYUZqRTByc2V0MkllRkxtVXVIV29FUWlaWUFyK2ZTeG9QNHJGaDd1ZXRHQ1E9PQo=",
+      "url": "https://github.com/Nightfell-dev/nightforge-addons/releases/download/Nightforge-v0.1.7/Nightforge_0.1.7_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWS9TcTBIcTNiSHlDdkNaNUFuRUh3U2ZqRTdCV2RYSVlSRFlDc2E1dHV2bXN6MFE4Yjk4cWpMRk43RU8zV0N5Tis3RlRMZnFtbytQTlRiQVgydTZNcUx4eUV5WEM4dndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk0MzU1CWZpbGU6TmlnaHRmb3JnZV8wLjEuNl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS42Cm5hSlZrQWw3NkhwaEdHTFpKWXdZK2tvc3FvSjVzUGFlbFpiQzBxemp2VjBVRVYyN0IwMVd5aWhPVFFBR0dOMDJzZmpVQSt6THJYcm9TMWZQWXlIRENBPT0K",
-      "url": "https://github.com/Nightfell-dev/nightforge-addons/releases/download/Nightforge-v0.1.6/Nightforge_0.1.6_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWS9TcTBIcTNiSDhRN1MyWllJR2hscnJEdzJaa1hHK1N4YlZwUUdBZHpORFQ5R2tZVkJzbXkxT0JvY0g1dVcwTjQvaDZWQkNBSUtWSi9uN0cxK2xHallHNUhHVkpCc3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc4MjEzCWZpbGU6TmlnaHRmb3JnZV8wLjEuN19hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS43Ckh0NkQ0TUFVTFlRL3kybmNFRHN6YlZZbEpyOVVOMEJhcCtJTk1wQWtxZzdZYTR1ZjJIeGNVZ0FQTHMwc0FOU0xCbzc2a3lEaHJMUWJEb2d0WHJIVERBPT0K",
+      "url": "https://github.com/Nightfell-dev/nightforge-addons/releases/download/Nightforge-v0.1.7/Nightforge_0.1.7_amd64.AppImage"
     }
   }
 }
