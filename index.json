@@ -6,13 +6,13 @@
       "name": "ByNight",
       "description": "One window for all your ByNight modules: Level, Craft, Gear, Tools, Waylaid and Tooltip Filter. Type /bn.",
       "author": "Nightfell",
-      "version": "0.1.0-alpha.87",
-      "download_url": "https://github.com/Nightfell-dev/nightforge-addons/releases/download/ByNight-v0.1.0-alpha.87/ByNight-0.1.0-alpha.87-forever.zip",
+      "version": "0.1.0-alpha.88",
+      "download_url": "https://github.com/Nightfell-dev/nightforge-addons/releases/download/ByNight-v0.1.0-alpha.88/ByNight-0.1.0-alpha.88-forever.zip",
       "folders": [
         "ByNight"
       ],
       "interface": "16001",
-      "published_at": "2026-12-03T02:53:01Z",
+      "published_at": "2026-12-03T03:18:26Z",
       "changelog": null
     }
   ]
